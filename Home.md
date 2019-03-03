@@ -13,7 +13,7 @@ Mārtiņš Rozītis -
 
 Rinalds Štauers - 
 
-## **Aplikācija**
+## **Aplikācijas nosaukums**
 Language-friend
 
 ## **Projekta mērķis**

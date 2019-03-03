@@ -1,6 +1,6 @@
 Welcome to the Language-friend wiki!
 
-## **Komandas sastāvs**
+## **"Grupa Nr.6" sastāvs**
 Sandris Ružāns - Programmētājs
 
 Inga Mukāne - Prezentācijas un Github

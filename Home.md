@@ -1,4 +1,4 @@
-_## Welcome to the Language-friend wiki!_
+## _Welcome to the Language-friend wiki!_
 
 ## **"Grupa Nr.6" sastāvs**
 Sandris Ružāns - Programmētājs

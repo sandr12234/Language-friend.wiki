@@ -5,13 +5,13 @@ Sandris Ružāns - Programmētājs
 
 Inga Mukāne - Prezentācijas un Github
 
-Agnese Gūtmane - 
+Agnese Gūtmane - Prezentēšana
 
-Druvis Tulišs - 
+Druvis Tulišs - Github
 
-Mārtiņš Rozītis - 
+Mārtiņš Rozītis - Programmētājs
 
-Rinalds Štauers - 
+Rinalds Štauers - Programmētājs
 
 ## **Aplikācijas nosaukums**
 Language-friend

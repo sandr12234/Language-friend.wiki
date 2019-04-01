@@ -22,4 +22,5 @@ Izraisīt cilvēkiem interesi mācīties svešvalodu, komunicējot ar cilvēkiem
 ## **Kā tas tiks īstenots**
 Tiks izveidota aplikācija, kurā cilvēki, ievadot datus par valodu zināšanām, piemēram, labi pārvalda angļu valodu, vēlas iemācīties franču valodu, spēs atrast sarunu biedru, kuram ir, piemēram, dzimtā valoda franču un vēlas apgūt angļu valodu. Tādējādi cilvēki spēs palīdzēt apgūt viens otram valodas.
 
- 
+## **Video prezentācija**
+https://failiem.lv/u/k683ftn8

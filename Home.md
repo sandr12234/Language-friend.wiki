@@ -44,3 +44,5 @@ Lai , piemēram, nosūtītu ziņu čata grupā vai personīgā ziņa var izmanto
 https://api.telegram.org/bot<token>/sendMessage?chat_id=<chat id>&text=<text>
 
 Pēc būtības Bots ir automatizēta sistēma, kas apstrāda un atbild uz JSON vaicājumiem. Aprakstāmais bots strādā pēc loģiskā koka principa t.i. visi pieļautie vaicājumi ir iestatiti. Turpmāk ir plānots pieslēgt NLP (Natural Language Processing) moduli, lai pārveidotu botu par pilnvērtīgu čatbotu. 
+
+## **Kāpēc mūsu aplikācija ir distributīvā sistēma?**
